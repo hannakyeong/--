@@ -1,0 +1,230 @@
+/*
+ * Page layout (Figma node 7:1228)
+ * - 토큰 사용 원칙: 색상은 var(--color-*), 스페이싱은 var(--spacing-*), 타이포는 var(--type-*).
+ * - 외곽 wrapper(.page)는 회색 배경으로 좌우 여백을 채우고,
+ *   .page__container는 1280px max-width로 중앙 정렬됨.
+ */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  background: var(--color-background-grey);
+  font-family: var(--font-family-sans);
+  color: var(--color-text-primary);
+}
+
+.page__gnb {
+  width: 100%;
+}
+
+.page__banner {
+  width: 100%;
+  display: block;
+}
+
+.page__container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 80px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 59px;
+}
+
+/* ------ section 1: 추천게임 + 로그인 ------ */
+.page__section-1 {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: var(--spacing-lg);
+}
+
+.page__recommend {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-xl);
+  flex: 0 0 auto;
+}
+
+.page__h1 {
+  margin: 0;
+  font-family: var(--type-h1-headline-font-family);
+  font-size: var(--type-h1-headline-font-size);
+  font-weight: var(--type-h1-headline-font-weight);
+  line-height: var(--type-h1-headline-line-height);
+  letter-spacing: var(--type-h1-headline-letter-spacing);
+  color: var(--color-text-primary);
+}
+
+.page__recommend-tag {
+  margin: 0;
+  font-family: var(--type-s2-subtitle-font-family);
+  font-size: var(--type-s2-subtitle-font-size);
+  font-weight: var(--type-s2-subtitle-font-weight);
+  line-height: var(--type-s2-subtitle-line-height);
+  color: var(--color-text-recommend);
+}
+
+.page__recommend-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: var(--spacing-xs);
+  align-items: center;
+}
+
+/* ------ Login 패널 ------ */
+.page__login {
+  flex: 1 1 0;
+  min-width: 0;
+  align-self: flex-end;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  height: 324px;
+  padding: 60px 30px;
+  background: var(--color-background-white);
+}
+
+.page__login-buttons {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xxs);
+}
+
+.page__login-primary {
+  width: 100%;
+}
+
+.page__login-secondary-row {
+  display: flex;
+  gap: var(--spacing-none);
+  width: 100%;
+}
+
+.page__login-secondary {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.page__login-links {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--type-b5-body-font-family);
+  font-size: var(--type-b5-body-font-size);
+  font-weight: var(--type-b5-body-font-weight);
+  line-height: var(--type-b5-body-line-height);
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+}
+
+.page__login-links-left {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+}
+
+.page__login-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page__login-link:hover {
+  text-decoration: underline;
+}
+
+/* ------ section: 전체 게임 ------ */
+.page__section-games {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.page__games-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.page__games-title {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--spacing-xs);
+}
+
+.page__community-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  color: var(--color-text-primary);
+  text-decoration: none;
+  font-family: var(--type-b2-body-font-family);
+  font-size: var(--type-b2-body-font-size);
+  font-weight: var(--type-b2-body-font-weight);
+  line-height: var(--type-b2-body-line-height);
+  padding-bottom: 4px;
+}
+
+.page__community-link:hover {
+  text-decoration: underline;
+}
+
+.page__search {
+  flex: 0 0 300px;
+}
+
+/* ------ 필터 영역 ------ */
+.page__filters {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding: var(--spacing-2xl);
+  background: var(--color-background-white);
+}
+
+.page__filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+/* ------ 카드 그리드 ------ */
+.page__card-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px var(--spacing-xl);
+  justify-items: stretch;
+}
+
+.page__card-list > li {
+  display: flex;
+}
+
+.page__card-list > li > * {
+  width: 100%;
+}
+
+/* ------ Footer ------ */
+.page__footer {
+  width: 100%;
+}

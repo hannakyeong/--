@@ -1,0 +1,83 @@
+.ui-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  padding: var(--spacing-2xl);
+  background: var(--color-background-footer);
+  font-family: var(--font-family-sans);
+}
+
+.ui-footer__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-sm);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ui-footer__item {
+  display: inline-flex;
+  align-items: center;
+}
+
+.ui-footer__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-text-footer-link);
+  font-family: var(--type-b5-body-font-family);
+  font-size: var(--type-b5-body-font-size);
+  font-weight: var(--type-b5-body-font-weight);
+  line-height: var(--type-b5-body-line-height);
+  letter-spacing: var(--type-b5-body-letter-spacing);
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.ui-footer__link:hover {
+  text-decoration: underline;
+}
+
+.ui-footer__link:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+.ui-footer__divider {
+  width: 1px;
+  height: 12px;
+  background: var(--color-background-divider);
+  flex-shrink: 0;
+}
+
+.ui-footer__company {
+  color: var(--color-text-footer-caption);
+  font-family: var(--type-c1-caption-font-family);
+  font-size: var(--type-c1-caption-font-size);
+  font-weight: var(--type-c1-caption-font-weight);
+  line-height: var(--type-c1-caption-line-height);
+  letter-spacing: var(--type-c1-caption-letter-spacing);
+  margin: 0;
+}
+
+.ui-footer__company > * + * {
+  margin-top: 0;
+}
+
+.ui-footer__copyright {
+  color: var(--color-text-footer-caption);
+  font-family: var(--type-c2-caption-font-family);
+  font-size: var(--type-c2-caption-font-size);
+  font-weight: var(--type-c2-caption-font-weight);
+  line-height: var(--type-c2-caption-line-height);
+  letter-spacing: var(--type-c2-caption-letter-spacing);
+  margin: 0;
+}

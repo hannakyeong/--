@@ -1,0 +1,76 @@
+.ui-search-bar {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  width: 300px;
+  padding: 0 var(--spacing-xxs);
+  border: 1px solid transparent;
+  border-bottom-color: var(--color-border-secondary);
+  border-radius: var(--spacing-xxs);
+  background: transparent;
+  transition:
+    border-color 150ms ease,
+    border-bottom-color 150ms ease;
+}
+
+/* fill 상태: 입력값이 있으면 placeholder는 사라지지만 룩은 default와 같음 (border-b 유지) */
+
+/* focus 상태: 4면 border가 focus 컬러로 전환 */
+.ui-search-bar:focus-within,
+.ui-search-bar[data-state="focus"] {
+  border-color: var(--color-border-focus);
+  border-bottom-color: var(--color-border-focus);
+}
+
+/* state=default / state=fill 강제 시: focus-within 룩을 덮어쓰지 않도록 보장 */
+.ui-search-bar[data-state="default"],
+.ui-search-bar[data-state="fill"] {
+  border-color: transparent;
+  border-bottom-color: var(--color-border-secondary);
+}
+
+.ui-search-bar__input {
+  flex: 1 0 0;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--color-text-primary);
+  font-family: var(--type-b5-body-font-family);
+  font-size: var(--type-b5-body-font-size);
+  font-weight: var(--type-b5-body-font-weight);
+  line-height: var(--type-b5-body-line-height);
+  letter-spacing: var(--type-b5-body-letter-spacing);
+  appearance: none;
+}
+
+.ui-search-bar__input::placeholder {
+  color: var(--color-text-grey);
+  opacity: 1;
+}
+
+.ui-search-bar__input::-webkit-search-cancel-button,
+.ui-search-bar__input::-webkit-search-decoration {
+  appearance: none;
+}
+
+.ui-search-bar__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin: 0;
+  padding: var(--spacing-sm);
+  border: 0;
+  background: transparent;
+  color: var(--color-icon-grey);
+  cursor: pointer;
+}
+
+.ui-search-bar__button:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: -2px;
+  border-radius: var(--spacing-xxs);
+}

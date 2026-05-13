@@ -1,0 +1,28 @@
+.ui-badge {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--spacing-xs);
+  border-radius: var(--spacing-lg);
+  color: var(--color-text-inverse);
+  font-family: var(--type-c2-caption-font-family);
+  font-size: var(--type-c2-caption-font-size);
+  font-weight: var(--type-c2-caption-font-weight);
+  line-height: var(--type-c2-caption-line-height);
+  letter-spacing: var(--type-c2-caption-letter-spacing);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.ui-badge[data-type="recommend"] {
+  background: var(--color-background-recommend);
+}
+
+.ui-badge[data-type="pick"] {
+  background: var(--color-background-pick);
+}
+
+.ui-badge[data-type="update"] {
+  background: var(--color-background-update);
+}

@@ -1,0 +1,117 @@
+:root {
+  /* Primitive - Primary */
+  --primitive-primary-50: #e6f1ff;
+  --primitive-primary-100: #b1d5ff;
+  --primitive-primary-200: #8bc0ff;
+  --primitive-primary-300: #55a4ff;
+  --primitive-primary-400: #3592ff;
+  --primitive-primary-500: #0277ff;
+  --primitive-primary-600: #026ce8;
+  --primitive-primary-700: #0154b5;
+  --primitive-primary-800: #01418c;
+  --primitive-primary-900: #01326b;
+
+  /* Primitive - Yellow */
+  --primitive-yellow-50: #fdf2e9;
+  --primitive-yellow-100: #f9d6bc;
+  --primitive-yellow-200: #f7c29c;
+  --primitive-yellow-300: #f3a66e;
+  --primitive-yellow-400: #f19552;
+  --primitive-yellow-500: #ed7a27;
+  --primitive-yellow-600: #d86f23;
+  --primitive-yellow-700: #a8571c;
+  --primitive-yellow-800: #824315;
+  --primitive-yellow-900: #643310;
+
+  /* Primitive - Blue */
+  --primitive-blue-50: #e6fbfb;
+  --primitive-blue-100: #b0f4f1;
+  --primitive-blue-200: #8aeeeb;
+  --primitive-blue-300: #54e7e2;
+  --primitive-blue-400: #33e2dc;
+  --primitive-blue-500: #00dbd3;
+  --primitive-blue-600: #00c7c0;
+  --primitive-blue-700: #009b96;
+  --primitive-blue-800: #007874;
+  --primitive-blue-900: #005c59;
+
+  /* Primitive - Green */
+  --primitive-green-50: #eafbf2;
+  --primitive-green-100: #bef3d6;
+  --primitive-green-200: #9eedc3;
+  --primitive-green-300: #72e4a7;
+  --primitive-green-400: #56df96;
+  --primitive-green-500: #2cd77c;
+  --primitive-green-600: #28c471;
+  --primitive-green-700: #1f9958;
+  --primitive-green-800: #187644;
+  --primitive-green-900: #125a34;
+
+  /* Primitive - Grey */
+  --primitive-grey-50: #f9f9f9;
+  --primitive-grey-100: #f2f2f2;
+  --primitive-grey-200: #dddddd;
+  --primitive-grey-300: #bbbbbb;
+  --primitive-grey-400: #999999;
+  --primitive-grey-500: #888888;
+  --primitive-grey-600: #666666;
+  --primitive-grey-700: #505050;
+  --primitive-grey-800: #333333;
+  --primitive-grey-900: #1a1a1a;
+
+  /* Primitive - White (with alpha) */
+  --primitive-white-100: #ffffff;
+  --primitive-white-90: #ffffffe5;
+  --primitive-white-80: #ffffffcc;
+  --primitive-white-70: #ffffffb2;
+  --primitive-white-60: #ffffff99;
+  --primitive-white-50: #ffffff80;
+  --primitive-white-40: #ffffff66;
+  --primitive-white-30: #ffffff4d;
+  --primitive-white-20: #ffffff33;
+  --primitive-white-10: #ffffff1a;
+
+  /* Primitive - Black (with alpha) */
+  --primitive-black-100: #000000;
+  --primitive-black-90: #000000e5;
+  --primitive-black-80: #000000cc;
+  --primitive-black-70: #000000b2;
+  --primitive-black-60: #00000099;
+  --primitive-black-50: #00000080;
+  --primitive-black-40: #00000066;
+  --primitive-black-30: #0000004d;
+  --primitive-black-20: #00000033;
+  --primitive-black-10: #0000001a;
+
+  /* Semantic - Text */
+  --color-text-primary: var(--primitive-grey-900);
+  --color-text-secondary: var(--primitive-grey-600);
+  --color-text-grey: var(--primitive-grey-400);
+  --color-text-inverse: var(--primitive-white-100);
+  --color-text-recommend: var(--primitive-blue-500);
+  --color-text-footer-link: var(--primitive-white-60);
+  --color-text-footer-caption: var(--primitive-white-50);
+
+  /* Semantic - Background */
+  --color-background-white: var(--primitive-white-100);
+  --color-background-grey: var(--primitive-grey-50);
+  --color-background-active: var(--primitive-primary-500);
+  --color-background-pressed: var(--primitive-primary-700);
+  --color-background-recommend: var(--primitive-blue-500);
+  --color-background-pick: var(--primitive-yellow-500);
+  --color-background-update: var(--primitive-green-500);
+  --color-background-primary-btn: var(--primitive-grey-900);
+  --color-background-secondary-btn: var(--primitive-grey-700);
+  --color-background-footer: var(--primitive-grey-800);
+  --color-background-divider: var(--primitive-white-20);
+  --color-background-pagenation: var(--primitive-white-10);
+
+  /* Semantic - Border */
+  --color-border-primary: var(--primitive-grey-900);
+  --color-border-secondary: var(--primitive-grey-300);
+  --color-border-focus: var(--primitive-primary-600);
+
+  /* Semantic - Icon */
+  --color-icon-grey: var(--primitive-grey-800);
+  --color-icon-light-grey: var(--primitive-grey-300);
+}

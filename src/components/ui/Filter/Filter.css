@@ -1,0 +1,41 @@
+.ui-filter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xxs) var(--spacing-xs);
+  border: 0;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+  text-transform: uppercase;
+  font-family: var(--type-b5-body-font-family);
+  font-size: var(--type-b5-body-font-size);
+  font-weight: var(--type-b5-body-font-weight);
+  line-height: var(--type-b5-body-line-height);
+  letter-spacing: var(--type-b5-body-letter-spacing);
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+.ui-filter:hover:not(:disabled):not([data-selected="true"]) {
+  background: var(--color-background-white);
+  color: var(--color-background-active);
+}
+
+.ui-filter[data-selected="true"] {
+  background: var(--color-background-primary-btn);
+  color: var(--color-text-inverse);
+}
+
+.ui-filter:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+.ui-filter:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  pointer-events: none;
+}

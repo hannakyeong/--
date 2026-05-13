@@ -1,0 +1,108 @@
+.ui-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  cursor: pointer;
+  text-align: center;
+  white-space: nowrap;
+  font-family: var(--font-family-sans);
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  border-radius: var(--radius-none);
+  background: var(--color-background-primary-btn);
+  color: var(--color-text-inverse);
+}
+
+.ui-button:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+.ui-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* size — lg */
+.ui-button[data-size="lg"] {
+  padding: var(--spacing-lg) var(--spacing-2xl);
+  font-family: var(--type-s2-subtitle-font-family);
+  font-size: var(--type-s2-subtitle-font-size);
+  font-weight: var(--type-s2-subtitle-font-weight);
+  line-height: var(--type-s2-subtitle-line-height);
+  letter-spacing: var(--type-s2-subtitle-letter-spacing);
+}
+
+/* size — md */
+.ui-button[data-size="md"] {
+  padding: var(--spacing-md) var(--spacing-xl);
+  font-family: var(--type-b1-body-font-family);
+  font-size: var(--type-b1-body-font-size);
+  font-weight: var(--type-b1-body-font-weight);
+  line-height: var(--type-b1-body-line-height);
+  letter-spacing: var(--type-b1-body-letter-spacing);
+}
+
+/* size — sm */
+.ui-button[data-size="sm"] {
+  padding: var(--spacing-sm) var(--spacing-lg);
+  font-family: var(--type-b3-body-font-family);
+  font-size: var(--type-b3-body-font-size);
+  font-weight: var(--type-b3-body-font-weight);
+  line-height: var(--type-b3-body-line-height);
+  letter-spacing: var(--type-b3-body-letter-spacing);
+}
+
+/* variant — primary */
+.ui-button[data-variant="primary"] {
+  background: var(--color-background-primary-btn);
+  color: var(--color-text-inverse);
+}
+
+/* variant — secondary */
+.ui-button[data-variant="secondary"] {
+  background: var(--color-background-secondary-btn);
+  color: var(--color-text-inverse);
+}
+
+/* variant — outline (pill) */
+.ui-button[data-variant="outline"] {
+  background: var(--color-background-white);
+  color: var(--color-text-primary);
+  border: 2px solid var(--color-border-primary);
+  border-radius: var(--radius-xl);
+}
+
+.ui-button[data-variant="outline"][data-size="lg"] {
+  padding: calc(var(--spacing-sm) - 2px) calc(var(--spacing-xl) - 2px);
+}
+
+.ui-button[data-variant="outline"][data-size="md"] {
+  padding: calc(var(--spacing-xs) - 2px) calc(var(--spacing-lg) - 2px);
+}
+
+.ui-button[data-variant="outline"][data-size="sm"] {
+  padding: calc(var(--spacing-xxs) - 2px) calc(var(--spacing-sm) - 2px);
+}
+
+/* hover — all variants share active blue */
+.ui-button:not(:disabled):hover {
+  background: var(--color-background-active);
+  color: var(--color-text-inverse);
+}
+
+.ui-button[data-variant="outline"]:not(:disabled):hover {
+  border-color: var(--color-background-active);
+}
+
+/* press — all variants share pressed blue */
+.ui-button:not(:disabled):active {
+  background: var(--color-background-pressed);
+  color: var(--color-text-inverse);
+}
+
+.ui-button[data-variant="outline"]:not(:disabled):active {
+  border-color: var(--color-background-pressed);
+}
